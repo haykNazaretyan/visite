@@ -1,3 +1,14 @@
 {
-  "items": []
+  "items": [
+    {
+      "year": "2026",
+      "category": "portraits",
+      "src": "assets/photos/2026/portraits/nkar.jpg"
+    },
+    {
+      "year": "2026",
+      "category": "taraz",
+      "src": "assets/photos/2026/taraz/IMG_20261206_220815_420.jpg"
+    }
+  ]
 }
