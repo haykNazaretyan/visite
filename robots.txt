@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hayknazaretyan.github.io/sitemap.xml

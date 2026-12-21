@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="hy" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Հայկ Նազարեթյան — Լուսանկարիչ | 10+ տարվա փորձ</title>
+  <meta name="description" content="Հայկ Նազարեթյան — պրոֆեսիոնալ լուսանկարիչ (10+ տարվա փորձ): Հարսանիքներ, սպորտ, դիմանկարներ և բնություն՝ ըստ տարեթվերի և բաժինների:" />
+  <meta name="robots" content="index,follow" />
+  <link rel="canonical" href="https://hayknazaretyan.github.io/" />
+  <link rel="alternate" hreflang="hy" href="https://hayknazaretyan.github.io/?lang=hy" />
+  <link rel="alternate" hreflang="en" href="https://hayknazaretyan.github.io/?lang=en" />
+  <link rel="alternate" hreflang="ru" href="https://hayknazaretyan.github.io/?lang=ru" />
+  <link rel="alternate" hreflang="x-default" href="https://hayknazaretyan.github.io/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Հայկ Նազարեթյան — Լուսանկարիչ" />
+  <meta property="og:description" content="10+ տարվա լուսանկարչական փորձ: Արխիվ ըստ տարեթվերի և բաժինների:" />
+  <meta property="og:image" content="assets/hero.svg" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hayk Nazaretyan",
+    "alternateName": ["Հայկ Նազարեթյան", "Айк Назаретян"],
+    "jobTitle": "Photographer",
+    "image": "https://hayknazaretyan.github.io/assets/hero.svg",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Yerevan",
+      "addressCountry": "AM"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" data-i18n="brand">Հայկ Նազարեթյան</a>
+    <nav class="nav">
+      <a href="#archive" data-i18n="nav_archive">Աշխատանքներ</a>
+      <a href="#contact" data-i18n="nav_contact">Կապ</a>
+    </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="hy" class="active">HY</button>
+      <button type="button" data-lang="en">EN</button>
+      <button type="button" data-lang="ru">RU</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/hero.jpg" alt="Hayk Nazaretyan" loading="eager" />
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="exp">10+ տարվա փորձ</p>
+        <h1 data-i18n="brand">Հայկ Նազարեթյան</h1>
+        <p class="lead" data-i18n="lead">Լուսանկարչական արխիվ՝ կազմակերպված տարեթվերի և ուղղությունների սկզբունքով։</p>
+        <a class="btn" href="#archive" data-i18n="cta">Դիտել գործերը</a>
+      </div>
+    </section>
+
+    <section id="archive" class="archive">
+      <div class="archive-head">
+        <h2 data-i18n="nav_archive">Աշխատանքներ</h2>
+        <div class="filters">
+          <select id="yearFilter" aria-label="Year"></select>
+          <div id="categoryChips" class="chips"></div>
+        </div>
+      </div>
+      <div id="gallery" class="gallery" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div>
+      <strong data-i18n="brand">Հայկ Նազարեթյան</strong>
+      <p data-i18n="contact_note">Կոնտակտային տվյալները կավելացվեն շուտով։</p>
+    </div>
+    <p class="phone">+374 00 000000</p>
+  </footer>
+
+  <dialog id="lightbox" class="lightbox">
+    <button id="closeLightbox" class="close-btn" aria-label="Close">×</button>
+    <img id="lightboxImg" alt="" />
+    <p id="lightboxMeta"></p>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
