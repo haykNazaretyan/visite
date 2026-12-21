@@ -1,0 +1,38 @@
+name: Build Photo Manifest
+on:
+  push:
+    paths:
+      - 'assets/photos/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Scan folders and generate manifest.json
+        run: |
+          python3 - <<'EOF'
+          import json, pathlib
+          root = pathlib.Path("assets/photos")
+          exts = {".jpg", ".jpeg", ".png", ".webp", ".avif", ".svg"}
+          items = []
+          if root.exists():
+              for p in sorted(root.rglob("*")):
+                  if p.is_file() and p.suffix.lower() in exts:
+                      parts = p.relative_to(root).parts
+                      if len(parts) >= 3:
+                          year, cat = parts[0], parts[1].lower()
+                          items.append({"year": year, "category": cat, "src": p.as_posix()})
+          pathlib.Path("manifest.json").write_text(json.dumps({"items": items}, ensure_ascii=False, indent=2))
+          EOF
+      - name: Commit manifest if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add manifest.json
+          git diff --staged --quiet || (git commit -m "chore: update photo manifest" && git push)
